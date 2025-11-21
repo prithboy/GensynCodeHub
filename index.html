@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gensyn CodeHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- HEADER / HERO -->
+    <header class="hero">
+      <div class="hero-logo-wrap">
+        <img src="public/gensyn-logo.gif" alt="Gensyn logo" class="hero-logo" />
+        <span class="hero-logo-text">Gensyn</span>
+      </div>
+
+      <h1 class="hero-title">Gensyn CodeHub</h1>
+
+      <p class="hero-subtitle">
+        An interactive guide to Gensyn’s CodeAssist, CodeZero, and their cooperative coding-agent ecosystem.
+      </p>
+    </header>
+
+    <!-- CARD GRID -->
+    <main class="content">
+      <section class="two-column-cards">
+  
+  <div class="column left-col">
+    <button class="topic-card" data-topic="what-is-codeassist"><span>What is CodeAssist?</span></button>
+    <button class="topic-card" data-topic="why-codeassist-exists"><span>Why CodeAssist Exists</span></button>
+    <button class="topic-card" data-topic="how-codeassist-works"><span>How CodeAssist Works</span></button>
+    <button class="topic-card" data-topic="what-is-codezero"><span>What is CodeZero?</span></button>
+    <button class="topic-card" data-topic="roles-ecosystem"><span>Roles in the Ecosystem</span></button>
+  </div>
+
+  <div class="column right-col">
+    <button class="topic-card" data-topic="reward-system"><span>How the Reward System Works</span></button>
+    <button class="topic-card" data-topic="task-flow"><span>How a Task Flows</span></button>
+    <button class="topic-card" data-topic="why-code-tasks"><span>Why Code-Based Tasks?</span></button>
+    <button class="topic-card" data-topic="dev-join"><span>How Developers Can Join</span></button>
+    <button class="topic-card" data-topic="vision-coding-agents"><span>CodeZero, RL-Swarm & Vision</span></button>
+  </div>
+
+</section>
+
+    <!-- FOOTER / CREDITS -->
+    <footer class="footer">
+      <div class="credit">
+        <img src="public/x-logo.png" alt="X logo" class="credit-x-logo" />
+        <span class="credit-text">Made by <a href="https://x.com/Prith_boy" target="_blank">@Prith_boy</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL (GLASS CARD) -->
+  <div id="topic-modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <article class="modal-card" role="dialog" aria-modal="true">
+      <header class="modal-header">
+        <h2 id="modal-title" class="modal-title"></h2>
+        <button class="modal-close" aria-label="Close">
+          ✕
+        </button>
+      </header>
+      <div id="modal-body" class="modal-body"></div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
